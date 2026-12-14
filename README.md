@@ -1,6 +1,5 @@
 # Data Composition and Conservative Regularization in Offline Reinforcement Learning
 
-**Author:** MA BENTENG
 
 This project studies how expert, mixed, and random datasets interact with conservative regularization in a simplified warehouse navigation simulation. It compares offline Double DQN (`alpha = 0`) with Conservative Q-Learning (`alpha = 0.1`) in `PointmassMedium-v0`.
 
@@ -106,11 +105,4 @@ This audits the pairs and runs all 18 conditions. Matching completed runs are sk
 
 Completed runs save `run_config.json`, `metrics.jsonl`, `final_evaluation.csv`, `final_model.pt`, `final_trajectory.npz`, `final_trajectory.png`, and `completed.json`. These generated files are not included in this source-only upload. Dataset caches and completed runs include hashes, so source or environment changes may make old files fail consistency checks.
 
-## Availability and verification status
 
-The original experiments were completed before the source files were renamed and comments were cleaned up. Original run artifacts were subsequently lost; retained numerical summaries and figures were used for the accompanying report. The current renamed source release has not been rerun end to end. This repository documents the implementation and the intended execution workflow, rather than claiming an independently verified reproduction of those original results. A new execution must record its own dependency versions, data fingerprints, and results.
-
-## References
-
-1. Kumar, A., Zhou, A., Tucker, G., and Levine, S. (2020). *Conservative Q-Learning for Offline Reinforcement Learning*. NeurIPS. https://arxiv.org/abs/2006.04779
-2. van Hasselt, H., Guez, A., and Silver, D. (2016). *Deep Reinforcement Learning with Double Q-Learning*. AAAI. https://arxiv.org/abs/1509.06461
